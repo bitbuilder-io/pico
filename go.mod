@@ -181,3 +181,5 @@ require (
 )
 
 tool golang.org/x/tools/cmd/deadcode
+
+replace github.com/jackc/pgx/v5 v5.8.0 => patch.socket.dev/gopatch/7725bc4a-ee16-4a03-b416-e870c40f3fcd/v5 v5.8.0-socketpatch.1
